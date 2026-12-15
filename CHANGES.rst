@@ -8,6 +8,23 @@ Changelog
 
 .. towncrier release notes start
 
+6.1.0 (2026-12-15)
+------------------
+
+New features:
+
+
+- Fire ``PrincipalLocalRolesModifiedEvent`` for each user or group whose local roles the sharing view changes, with the roles before and after, and ``LocalRolesInheritanceModifiedEvent`` when it switches inheriting local roles on or off.
+  Audit logging needs these to record privilege changes, as required by the NIS2 directive.
+  [jladage] (#93)
+
+
+Internal:
+
+
+- Update configuration files with plone.meta 2.13.2, and use the license expression GPL-2.0-only. Test with Python 3.11 to 3.15; Python 3.10 is no longer supported, as in Plone 6.2. @jladage
+
+
 6.0.0 (2026-05-07)
 ------------------
 
